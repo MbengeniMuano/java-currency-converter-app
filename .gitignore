@@ -1,0 +1,21 @@
+# OS/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Node leftovers
+node_modules/
+
+# Java build output
+out/
+
+# Logs and temp
+*.log
+*.tmp
+
+# Lib jars (downloaded by setup script)
+lib/
+
+# PowerShell history
+*.pshist
